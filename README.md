@@ -1,24 +1,24 @@
-# SPLICERA-Releases
-SPLICERA — Sample Browser and Audio Workflow Tool
 # SPLICERA
 
-SPLICERA — браузер сэмплов и MIDI-сэмплер. Приложение доступно в версиях Standalone и VST3. В Library можно прослушивать, сохранять и отмечать избранные сэмплы и лупы.
+**English** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Қазақша](README.kk.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-## Скачать
+SPLICERA is a sample browser and MIDI sampler available as a Standalone app and a VST3 plug-in. Use Library to preview and save samples and loops, and mark your favourites.
 
-[Все выпуски SPLICERA](https://github.com/VLADenSLAV/SPLICERA-Releases/releases)
+## Download
 
-В карточке выпуска откройте **Assets** и выберите нужный файл.
+[All SPLICERA releases](https://github.com/VLADenSLAV/SPLICERA-Releases/releases)
 
-| Платформа | Файл | Компоненты |
+Open **Assets** on a release page and choose the file you need.
+
+| Platform | File | Components |
 | --- | --- | --- |
-| Windows x64 | `SPLICERA-Setup-x64.exe` | Standalone с ASIO и VST3. В установщике можно выбрать компоненты. |
-| macOS Intel и Apple Silicon | `SPLICERA-macOS-universal.pkg` | Standalone и VST3. Загружайте его из выпуска, в котором он размещён. Эта сборка предоставляет локальную Library и сэмплер. |
+| Windows x64 | `SPLICERA-Setup-x64.exe` | Standalone with ASIO and VST3. Choose the components in the installer. |
+| macOS for Intel and Apple Silicon | `SPLICERA-macOS-universal.pkg` | Standalone and VST3 with a local Library and sampler. Available in releases that include a macOS package. |
 
-Для установки обновления закройте SPLICERA и DAW. В описании каждого выпуска указано, какие платформы и версии проверены. Если возникла ошибка, укажите версию SPLICERA, операционную систему, DAW и шаги для воспроизведения. [Сообщить об ошибке](https://github.com/VLADenSLAV/SPLICERA-Releases/issues/new)
+Close SPLICERA and your DAW before updating. See the release notes for the platforms and versions tested. When reporting an issue, include your SPLICERA version, operating system, DAW, and steps to reproduce it. [Report an issue](https://github.com/VLADenSLAV/SPLICERA-Releases/issues/new)
 
-## Авторы и исходники
+## Credits and source code
 
-SPLICERA создана на основе Splicerr от Robert-K (Kosro). [Исходный проект Splicerr](https://github.com/Robert-K/splicerr)
+SPLICERA is based on Splicerr by Robert-K (Kosro). [Original Splicerr project](https://github.com/Robert-K/splicerr)
 
-Соответствующие исходники и уведомления о лицензиях приложены к выпускам. SPLICERA использует JUCE и распространяется на условиях AGPL-3.0. Для сторонних компонентов применяются их собственные лицензии.
+The corresponding source code and licence notices are included with the releases. SPLICERA uses JUCE and is distributed under AGPL-3.0. Third-party components are covered by their respective licences.
